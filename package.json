@@ -1,0 +1,27 @@
+{
+  "name": "practice-redgreenrefactor-sima-a",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayazsima/practice-redGreenRefactor-Sima-A.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ayazsima/practice-redGreenRefactor-Sima-A/issues"
+  },
+  "homepage": "https://github.com/ayazsima/practice-redGreenRefactor-Sima-A#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
